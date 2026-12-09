@@ -25,20 +25,22 @@
 <body>
 <main>
 <h1>Privacy Policy — IMUNO</h1>
-<p><strong>Last updated: 6 October 2026</strong></p>
+<p><strong>Last updated: 8 December 2026</strong></p>
 <p>IMUNO is published by Clinica Medica Sampaio e Goncalves LTDA. Everything below describes what the game actually does. If the game changes, this page changes with it.</p>
 <hr>
 <h2>The short version</h2>
 <p>IMUNO has no accounts. It never asks for your name, your email, your phone number or your location, and it cannot read your contacts, photos or files.</p>
-<p>It does three things that involve data:</p>
+<p>It does four things that involve data:</p>
 <ol>
   <li>On Android, it sends anonymous gameplay statistics, so the game can be balanced. You can turn this off in Settings, and turning it off stops the collection itself, not just the sending. Where the law requires consent first, such as the European Economic Area and the United Kingdom, it starts switched off and only runs if you switch it on. On iPhone, these statistics never leave the device.</li>
   <li>It shows rewarded video ads when you choose to watch one, through Google AdMob. Where the law requires consent, a form appears the first time you open the game and the game serves no ad until you have answered it.</li>
   <li>It verifies purchases and ad rewards on our server, so that what you paid for is actually yours.</li>
+  <li>On iPhone, when the game crashes, it sends a crash report so the crash can be fixed. The same setting turns this off, under the same consent rules.</li>
 </ol>
 <h2>What is collected, and why</h2>
 <p><strong>A random install identifier.</strong> When you first open the game, it generates a random number that identifies this installation. It is not derived from your device, your account or anything about you, and it is not shared with anyone outside the services listed below. It exists so the server can tell that the ad you just watched, or the purchase you just made, belongs to this copy of the game. Because purchases are restored from the server and never from the device alone, the game sends this identifier to our server, and our server passes it to RevenueCat, every time the game starts, whether or not you have bought anything. Uninstalling the app removes it from the device; if your phone backs up app data (Android backup on your Google account, or an iCloud backup on iPhone), restoring that backup can bring it back together with your progress.</p>
 <p><strong>Gameplay statistics (Android only).</strong> Things like how long a session lasted, which cell you unlocked and when, which invader you chose, and how many Resolutions you have done. They are used to balance the game and for nothing else. This is the part you can switch off in Settings, under "Share anonymous usage data". The iPhone version contains no analytics service: there the statistics are kept in a file on the device and never sent. On Android these statistics are processed by Google Firebase Analytics, which also collects its own technical information, such as your device model, operating system version, country and a Firebase installation identifier. Switching the setting off stops both: we send nothing, and Firebase itself stops collecting. It also starts switched off, and nothing is collected at all, until the game knows which privacy rules apply where you are.</p>
+<p><strong>Crash reports (iPhone only).</strong> When the game crashes on an iPhone, Google Firebase Crashlytics records what the game was doing at that moment: the technical trace of the crash, the game's version, a few facts about your progress (how many Resolutions you have done), your device model, iOS version, and a Crashlytics installation identifier. It is sent the next time the game can send it, and used only to find and fix the crash. It follows the same "Share anonymous usage data" setting as the statistics: switched off, nothing is sent, and where the law requires consent it stays off until you switch it on. It never includes your name, your account or anything you type.</p>
 <p><strong>Advertising data.</strong> When you first open the game it asks Google whether a consent form is required where you are, using Google's User Messaging Platform. That question sends no identifier and collects nothing about you. If a form is required, it is shown before any ad is requested, and your answer is stored on your device; you can change it at any time under Settings, "Ad privacy choices".</p>
 <p>If, and only if, you then choose to watch a rewarded ad, the Google AdMob SDK starts and may collect your device's advertising identifier, IP address and technical device information in order to select and measure the ad, within the limits of the answer you gave. If you never watch an ad, the advertising SDK never starts. Google's handling of this data is described at <a href="https://policies.google.com/technologies/ads">https://policies.google.com/technologies/ads</a>.</p>
 <p><strong>Purchases.</strong> If you buy something, Google Play (on Android) or the Apple App Store (on iPhone) processes the payment. We never see your payment details. The store gives the app a proof of purchase (a purchase token on Android, a signed transaction on iPhone), which our server sends to RevenueCat to confirm the purchase is genuine. We store which product was bought and the transaction identifier, next to the random install identifier, so the purchase stays yours after a reinstall.</p>
@@ -47,6 +49,7 @@
 <h2>Who the data reaches</h2>
 <ul>
   <li><strong>Google Firebase Analytics</strong> — gameplay statistics on Android, unless you turned them off. <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></li>
+  <li><strong>Google Firebase Crashlytics</strong> — crash reports on iPhone, unless you turned the setting off. <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></li>
   <li><strong>Google AdMob</strong> — advertising data, only after you choose to watch an ad. <a href="https://policies.google.com/technologies/ads">https://policies.google.com/technologies/ads</a></li>
   <li><strong>Google Play Billing</strong> — purchases on Android. <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
   <li><strong>Apple App Store</strong> — purchases on iPhone. <a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a></li>
